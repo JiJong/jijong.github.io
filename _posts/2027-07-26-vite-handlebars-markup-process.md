@@ -3,7 +3,7 @@ layout: post
 title: "Vite + handlebars.js로 마크업 작업환경 및 프로세스 개선하기"
 description: "레거시 페이지 단위 HTML/CSS 마크업 구조에서 Vite + handlebars.js + SCSS 기반 컴포넌트 구조로 전환하며 개선한 작업환경과 검수 프로세스"
 date: 2026-07-26
-tags: [work, markup, vite]
+tags: [build, bundler, front-end]
 comments: true
 share: true
 ---
