@@ -50,7 +50,7 @@ share: true
 
 ### 1) Vite
 
-<img src="../images/vite.jpg" width="360" style="margin: 0 auto" />
+<img src="/images/vite.jpg" width="360" />
 
 - 차세대 프론트엔드 번들링 도구로, 빌드와 개발 서버 구동 속도가 매우 빠름
 - 내부적으로 사용하는 Go 기반 esbuild는 기존 Webpack, Parcel 대비 10~100배 빠른 속도를 제공함
@@ -68,14 +68,14 @@ share: true
 
 ### 2) handlebars.js
 
-<img src="../images/handlebars.jpg" width="360" style="margin: 0 auto" />
+<img src="/images/handlebars.jpg" width="360" />
 
 - 자바스크립트 템플릿 엔진으로, Mustache(`{{ }}`) 문법 기반의 템플릿 인자를 통해 데이터를 동적으로 표현할 수 있음
 - HTML + 브래킷 구성이라 디자이너와도 이해하기 쉬운 구조를 공유할 수 있어 협업에 유리함
 
 ### 3) SASS(SCSS)
 
-<img src="../images/sass.png" width="360" style="margin: 0 auto" />
+<img src="/images/sass.png" width="360" />
 
 - CSS 전처리기로, 복잡한 CSS 작업을 단순화하고 코드 재사용성·가독성을 높여 유지보수를 쉽게 해줌
 - 브라우저가 직접 해석할 수 없기 때문에 전처리기 문법으로 작성 후 CSS로 컴파일해서 사용함
@@ -101,7 +101,7 @@ share: true
 
 ### 5) Build (Rollup.js)
 
-<img src="../images/rollup.jpeg" width="360" style="margin: 0 auto" />
+<img src="/images/rollup.jpeg" width="360" />
 
 - 작은 코드 조각을 라이브러리나 애플리케이션처럼 더 크고 복잡한 단위로 컴파일하는 JS 모듈 번들러
 - Vite가 지원하는 ES 모듈을 활용해 필요한 기능을 자유도 높게 결합할 수 있고, 최소한의 구성만 포함하기 때문에 더 가볍고 빠름
@@ -139,7 +139,7 @@ export default {
 
 ### 6) Cloudflare Pages를 활용한 검수 프로세스
 
-<img src="../images/cloujdfare pages.jpg" width="360" style="margin: 0 auto" />
+<img src="/images/cloujdfare pages.jpg" width="360" />
 
 - Git 저장소 연동 또는 CLI(Wrangler) 기반 직접 업로드로 정적 웹 애플리케이션을 배포할 수 있는 CDN 기반 호스팅 서비스
 
