@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "이벤트 페이지 성능 개선"
-description: "이벤트 목록/상세 페이지 성능 개선 작업 정리"
+title: "제주항공 - 이벤트 상세/목록 페이지 성능 개선"
+description: "제주항공 홈페이지 이벤트 목록/상세 페이지 성능 개선 작업 정리"
 date: 2026-12-17
 tags: [성능, Lighthouse, 프론트엔드]
 comments: true
